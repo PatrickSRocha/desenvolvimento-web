@@ -1,0 +1,14 @@
+# build
+/target
+.vscode
+
+# docker
+docker-compose.yml
+dockerfile
+
+# git
+.gitignore
+
+# ambiente
+.env
+.env.example
